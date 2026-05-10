@@ -1,0 +1,10 @@
+*.jou
+*.log
+*.str
+
+project_fnf1.cache/
+project_fnf1.hw/
+project_fnf1.ip_user_files/
+project_fnf1.sim/
+
+.Xil/

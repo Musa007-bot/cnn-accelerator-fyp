@@ -1,0 +1,14 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/vivado/project_13/project_13.srcs/sources_1/new/cnn_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/vivado/project_13/project_13.srcs/sources_1/new/conv3x3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv3x3
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/vivado/project_13/project_13.srcs/sources_1/new/line_buffer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module line_buffer
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/vivado/project_13/project_13.srcs/sources_1/new/pe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pe
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/vivado/project_13/project_13.srcs/sources_1/new/relu.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module relu
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/vivado/project_13/project_13.srcs/sources_1/new/window_generator.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module window_generator
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/vivado/project_13/project_13.srcs/sim_1/new/tb_cnn_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_cnn_top

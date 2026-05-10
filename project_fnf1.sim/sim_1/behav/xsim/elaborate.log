@@ -1,0 +1,32 @@
+Vivado Simulator 2018.2
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.2/bin/unwrapped/win64.o/xelab.exe -wto 4ef9ea65981b4a88947fa345259e399c --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_cnn_top_behav xil_defaultlib.tb_cnn_top xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/vivado/project_13/project_13.srcs/sources_1/new/cnn_top.v" Line 1. Module cnn_top doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado/project_13/project_13.srcs/sources_1/new/line_buffer.v" Line 1. Module line_buffer doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado/project_13/project_13.srcs/sources_1/new/window_generator.v" Line 1. Module window_generator doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado/project_13/project_13.srcs/sources_1/new/conv3x3.v" Line 1. Module conv3x3 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado/project_13/project_13.srcs/sources_1/new/pe.v" Line 1. Module pe doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado/project_13/project_13.srcs/sources_1/new/pe.v" Line 1. Module pe doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado/project_13/project_13.srcs/sources_1/new/pe.v" Line 1. Module pe doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado/project_13/project_13.srcs/sources_1/new/pe.v" Line 1. Module pe doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado/project_13/project_13.srcs/sources_1/new/pe.v" Line 1. Module pe doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado/project_13/project_13.srcs/sources_1/new/pe.v" Line 1. Module pe doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado/project_13/project_13.srcs/sources_1/new/pe.v" Line 1. Module pe doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado/project_13/project_13.srcs/sources_1/new/pe.v" Line 1. Module pe doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado/project_13/project_13.srcs/sources_1/new/pe.v" Line 1. Module pe doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/vivado/project_13/project_13.srcs/sources_1/new/relu.v" Line 1. Module relu doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.line_buffer
+Compiling module xil_defaultlib.window_generator
+Compiling module xil_defaultlib.pe
+Compiling module xil_defaultlib.conv3x3
+Compiling module xil_defaultlib.relu
+Compiling module xil_defaultlib.cnn_top
+Compiling module xil_defaultlib.tb_cnn_top
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_cnn_top_behav
